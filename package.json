@@ -1,0 +1,8 @@
+{
+  "name": "rinsma-personalize-review",
+  "private": true,
+  "type": "module",
+  "description": "Overzicht van PI Personalize-mails voor Rinsma Modeplein, met feedback naar Supabase",
+  "engines": { "node": ">=18" },
+  "scripts": { "dev": "netlify dev" }
+}
